@@ -1,14 +1,21 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Krishna VP. Backend + AI engineer. Go, Python, FastAPI, RAG, LLM agents." width="100%" />
-</p>
+```console
+$ whoami
+krishna-vp · backend + AI engineer · B.Tech ECE (Biomedical) @ VIT Vellore
 
-<p align="center">
+$ cat stack.txt
+Go · Python · FastAPI · PostgreSQL · Redis · Celery · Docker · RAG · LLM agents
+
+$ ls ~/building
+claude-code-by-hand/   adaptive_learning/   circuitlens/
+```
+
+<p>
   <a href="https://www.linkedin.com/in/vp-krishna/"><img src="https://img.shields.io/badge/LinkedIn-vp--krishna-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://krishnavp.medium.com/"><img src="https://img.shields.io/badge/Medium-krishnavp-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="mailto:krishnavp230907@gmail.com"><img src="https://img.shields.io/badge/Email-krishnavp230907-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-I build backends and the AI that runs on them: Go and Python services, job queues, retrieval pipelines, and the checks that stop a model from being confidently wrong. B.Tech ECE (Biomedical) at VIT Vellore.
+I build backends and the AI that runs on them: Go and Python services, job queues, retrieval pipelines, and the checks that stop a model from being confidently wrong.
 
 > **Now:** rebuilding Claude Code by hand, one feature a week (agent loop, tools, permissions, context), with no AI-written code.
 > Episode 1: [*The model can't do anything*](https://krishnavp.medium.com/building-a-mini-claude-code-with-me-1-the-model-cant-do-anything-e70f30975ca8) →
